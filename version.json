@@ -1,2 +1,6 @@
-{"versionName":"1.56","versionCode":57,"apkUrl":"https://github.com/danielepasquare-cell/bull-iptv/releases/download/v1.56/bull-iptv-1.56.apk","notes":"Account Google semplificato"}
-
+{
+  "versionCode": 61,
+  "versionName": "1.60",
+  "apkUrl": "https://github.com/danielepasquare-cell/bull-iptv/releases/download/v1.60/bull-iptv-1.60.apk",
+  "notes": "L'ultima lista aperta resta salvata completa nell'app: alla riapertura tutti i canali sono subito nei menu, anche senza rete, e l'aggiornamento avviene dietro senza svuotare niente o riavviare il canale. Nient'altro cambia."
+}

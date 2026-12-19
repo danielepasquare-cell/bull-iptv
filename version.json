@@ -1,6 +1,1 @@
-{
-  "versionCode": 61,
-  "versionName": "1.60",
-  "apkUrl": "https://github.com/danielepasquare-cell/bull-iptv/releases/download/v1.60/bull-iptv-1.60.apk",
-  "notes": "L'ultima lista aperta resta salvata completa nell'app: alla riapertura tutti i canali sono subito nei menu, anche senza rete, e l'aggiornamento avviene dietro senza svuotare niente o riavviare il canale. Nient'altro cambia."
-}
+{"versionCode":64,"versionName":"1.63","apkUrl":"https://github.com/danielepasquare-cell/bull-iptv/releases/download/v1.63/bull-iptv-1.63.apk","notes":"Menù nuovi a pannelli arrotondati sopra il video, Aspetto con tema chiaro e scuro, controllo menù nel report Diagnosi, catalogo con frecce fra le locandine. Si sincronizzano solo liste, EPG e film, serie TV e anime: ogni dispositivo ha le sue impostazioni. In Account trovi Inquadra il QR Google della TV."}

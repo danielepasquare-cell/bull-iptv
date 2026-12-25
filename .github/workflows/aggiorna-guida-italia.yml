@@ -1,0 +1,39 @@
+# Da mettere in .github/workflows/aggiorna-guida-italia.yml nel repo bull-iptv,
+# insieme a unisci_epg.py nella radice del repo (o in una cartella epg/).
+# NON caricato: lo carica Daniele quando decide.
+name: Aggiorna guida Italia
+
+on:
+  schedule:
+    # Due volte al giorno (orari UTC): le sorgenti si aggiornano di notte.
+    - cron: "15 4 * * *"
+    - cron: "15 16 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  guida:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scarica le sorgenti pubbliche e unisci
+        run: |
+          LIST=""
+          [ -f canali-live.m3u ] && LIST="--list canali-live.m3u"
+          python3 unisci_epg.py $LIST --out guida-italia.xml.gz --report report-guida-italia.md
+      - name: Pubblica se cambiata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add guida-italia.xml.gz report-guida-italia.md
+          if git diff --cached --quiet; then
+            echo "Guida invariata"
+          else
+            git commit -m "Guida Italia aggiornata $(date -u +%F)"
+            git push
+          fi

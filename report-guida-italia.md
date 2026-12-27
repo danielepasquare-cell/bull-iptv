@@ -1,27 +1,27 @@
 # Guida Italia unita — report
 
-Generata il 2026-12-26 21:07 (Europe/Rome), finestra -12 ore / +3 giorni.
+Generata il 2026-12-27 12:12 (Europe/Rome), finestra -12 ore / +3 giorni.
 
 ## Sorgenti verificate scaricandole
 
 | Sorgente | URL | Ultima modifica | Byte gz | Canali | Programmi | Finestra |
 |---|---|---|---:|---:|---:|---|
-| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Sat, 26 Dec 2026 17:39:59 GMT | 1740076 | 196 | 20777 | 25/12 00:00 → 30/12 00:00 |
+| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Sun, 27 Dec 2026 05:39:22 GMT | 1706823 | 196 | 20571 | 26/12 00:00 → 30/12 06:15 |
 | Open-EPG Italia | https://www.open-epg.com/files/italy.xml.gz | Sat, 26 Dec 2026 17:04:47 GMT | 1097142 | 350 | 23188 | 25/12 00:00 → 29/12 06:00 |
-| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Sat, 26 Dec 2026 16:02:16 GMT | 2322741 | 307 | 42598 | 25/12 05:00 → 05/01 02:00 |
-| epg-guide.com generica | http://www.epg-guide.com/it.gz | Sat, 26 Dec 2026 07:42:32 GMT | 7229136 | 1495 | 121005 | 11/12 01:10 → 30/12 00:00 |
+| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Sun, 27 Dec 2026 08:16:43 GMT | 2355962 | 308 | 42925 | 26/12 05:00 → 06/01 02:00 |
+| epg-guide.com generica | http://www.epg-guide.com/it.gz | Sun, 27 Dec 2026 07:42:23 GMT | 7323977 | 1495 | 122843 | 11/12 01:10 → 31/12 00:00 |
 
 ## File unito
 
 - Canali con programmi nella finestra: **525**
-- Programmi (deduplicati canale+orario, descrizione più ricca): **37616**
-- Canali con programma in onda adesso: **509**
-- XML: 12971452 byte · gzip: 2939889 byte
-- Sky in onda adesso: 79 · DAZN: 100 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 35 · K2: 1 · Frisbee: 1 · Boing Plus: 1
+- Programmi (deduplicati canale+orario, descrizione più ricca): **39549**
+- Canali con programma in onda adesso: **508**
+- XML: 13876807 byte · gzip: 3140605 byte
+- Sky in onda adesso: 78 · DAZN: 100 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 35 · K2: 1 · Frisbee: 1 · Boing Plus: 1
 
 ## Copertura sulla lista (488 canali, programma in onda adesso)
 
-- epgshare01 IT1: **67/488**
+- epgshare01 IT1: **66/488**
 - Open-EPG Italia: **81/488**
 - IPTV-EPG.org Italia: **69/488**
 - epg-guide.com generica: **41/488**

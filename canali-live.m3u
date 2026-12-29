@@ -60,16 +60,12 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/niSlrqT_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="Boing.it" tvg-name="BOING" tvg-chno="40" group-title="Mediaset",BOING
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wlLgSiA_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="K2.it" tvg-name="K2" tvg-chno="41" group-title="Nazionali",K2
-http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lu1DPVb_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="RaiGulp.it" tvg-name="Rai Gulp" tvg-chno="42" group-title="Rai",Rai Gulp
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=raiplayappletv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DRSa3ys_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="RaiYoyo.it" tvg-name="Rai YoYo" tvg-chno="43" group-title="Rai",Rai YoYo
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=raiplayappletv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9y1zIAe_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="Frisbee.it" tvg-name="Frisbee" tvg-chno="44" group-title="Bambini",Frisbee
 https://amg16146-wbdi-amg16146c7-samsung-it-1840.playouts.now.amagi.tv/playlist/amg16146-warnerbrosdiscoveryitalia-frisbee-samsungit/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://miglior.miweb.cc/copertinenuove/bambini2022/boingplus.png" tvg-id="BoingPlus.it" tvg-name="Boing Plus" tvg-chno="45" group-title="Bambini",Boing Plus
-http://edge02.cdn.omxx.net/live/it/it/unit/boing-plus/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oK2DcDJ_d.webp?maxwidth=320&shape=thumb&fidelity=high" tvg-id="Cartoonito.it" tvg-name="Cartoonito" tvg-chno="46" group-title="Mediaset",Cartoonito
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Super%21_logo_2015.svg/330px-Super%21_logo_2015.svg.png" tvg-id="Super!.it" tvg-name="Super!" tvg-chno="47" group-title="Nazionali",Super!

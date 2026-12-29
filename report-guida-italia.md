@@ -1,29 +1,29 @@
 # Guida Italia unita — report
 
-Generata il 2026-12-28 14:14 (Europe/Rome), finestra -12 ore / +3 giorni.
+Generata il 2026-12-29 01:37 (Europe/Rome), finestra -12 ore / +3 giorni.
 
 ## Sorgenti verificate scaricandole
 
 | Sorgente | URL | Ultima modifica | Byte gz | Canali | Programmi | Finestra |
 |---|---|---|---:|---:|---:|---|
-| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Mon, 28 Dec 2026 11:38:40 GMT | 1674583 | 196 | 20671 | 27/12 00:00 → 31/12 06:15 |
+| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Mon, 28 Dec 2026 23:38:31 GMT | 1659892 | 196 | 20702 | 28/12 00:00 → 02/01 00:00 |
 | Open-EPG Italia | https://www.open-epg.com/files/italy.xml.gz | Mon, 28 Dec 2026 10:11:34 GMT | 959983 | 350 | 19550 | 27/12 00:00 → 31/12 04:45 |
-| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Mon, 28 Dec 2026 07:24:19 GMT | 1731386 | 156 | 27883 | 27/12 06:00 → 07/01 02:00 |
+| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Mon, 28 Dec 2026 20:18:53 GMT | 1836966 | 267 | 37141 | 28/12 00:00 → 07/01 02:00 |
 | epg-guide.com generica | http://www.epg-guide.com/it.gz | Mon, 28 Dec 2026 07:42:12 GMT | 7133162 | 1495 | 123888 | 11/12 01:10 → 01/01 00:00 |
 
 ## File unito
 
-- Canali con programmi nella finestra: **378**
-- Programmi (deduplicati canale+orario, descrizione più ricca): **35328**
-- Canali con programma in onda adesso: **362**
-- XML: 12897246 byte · gzip: 2967256 byte
-- Sky in onda adesso: 72 · DAZN: 2 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 35 · K2: 1 · Frisbee: 1 · Boing Plus: 1
+- Canali con programmi nella finestra: **494**
+- Programmi (deduplicati canale+orario, descrizione più ricca): **37635**
+- Canali con programma in onda adesso: **493**
+- XML: 13607803 byte · gzip: 2979122 byte
+- Sky in onda adesso: 77 · DAZN: 100 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 33 · K2: 1 · Frisbee: 1 · Boing Plus: 1
 
 ## Copertura sulla lista (488 canali, programma in onda adesso)
 
 - epgshare01 IT1: **66/488**
-- Open-EPG Italia: **82/488**
-- IPTV-EPG.org Italia: **64/488**
+- Open-EPG Italia: **81/488**
+- IPTV-EPG.org Italia: **61/488**
 - epg-guide.com generica: **41/488**
 - **Unione: 83/488**
 

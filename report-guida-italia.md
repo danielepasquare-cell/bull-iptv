@@ -1,22 +1,22 @@
 # Guida Italia unita — report
 
-Generata il 2026-12-29 13:39 (Europe/Rome), finestra -12 ore / +3 giorni.
+Generata il 2026-12-29 23:13 (Europe/Rome), finestra -12 ore / +3 giorni.
 
 ## Sorgenti verificate scaricandole
 
 | Sorgente | URL | Ultima modifica | Byte gz | Canali | Programmi | Finestra |
 |---|---|---|---:|---:|---:|---|
-| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Tue, 29 Dec 2026 11:38:31 GMT | 1659892 | 196 | 20702 | 28/12 00:00 → 02/01 00:00 |
+| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Tue, 29 Dec 2026 17:39:49 GMT | 1659892 | 196 | 20702 | 28/12 00:00 → 02/01 00:00 |
 | Open-EPG Italia | https://www.open-epg.com/files/italy.xml.gz | Tue, 29 Dec 2026 09:32:39 GMT | 974007 | 350 | 21213 | 28/12 00:00 → 01/01 03:20 |
-| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Tue, 29 Dec 2026 07:04:37 GMT | 1846693 | 267 | 37031 | 29/12 00:00 → 08/01 02:00 |
+| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Tue, 29 Dec 2026 15:08:19 GMT | 1846693 | 267 | 37031 | 29/12 00:00 → 08/01 02:00 |
 | epg-guide.com generica | http://www.epg-guide.com/it.gz | Tue, 29 Dec 2026 07:42:18 GMT | 7137113 | 1495 | 123520 | 11/12 01:10 → 02/01 00:00 |
 
 ## File unito
 
 - Canali con programmi nella finestra: **514**
-- Programmi (deduplicati canale+orario, descrizione più ricca): **38650**
+- Programmi (deduplicati canale+orario, descrizione più ricca): **35274**
 - Canali con programma in onda adesso: **498**
-- XML: 13433257 byte · gzip: 3053886 byte
+- XML: 12346942 byte · gzip: 2771096 byte
 - Sky in onda adesso: 77 · DAZN: 100 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 33 · K2: 1 · Frisbee: 1 · Boing Plus: 1
 
 ## Copertura sulla lista (486 canali, programma in onda adesso)

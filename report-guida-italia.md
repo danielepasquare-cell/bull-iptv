@@ -1,30 +1,30 @@
 # Guida Italia unita — report
 
-Generata il 2026-12-31 22:51 (Europe/Rome), finestra -12 ore / +3 giorni.
+Generata il 2027-01-01 13:52 (Europe/Rome), finestra -12 ore / +3 giorni.
 
 ## Sorgenti verificate scaricandole
 
 | Sorgente | URL | Ultima modifica | Byte gz | Canali | Programmi | Finestra |
 |---|---|---|---:|---:|---:|---|
-| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Thu, 31 Dec 2026 17:42:17 GMT | 1730269 | 196 | 20746 | 30/12 00:00 → 04/01 00:45 |
-| Open-EPG Italia | https://www.open-epg.com/files/italy.xml.gz | Thu, 31 Dec 2026 08:28:53 GMT | 988696 | 350 | 20663 | 30/12 00:00 → 03/01 00:00 |
-| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Thu, 31 Dec 2026 15:01:14 GMT | 1862322 | 267 | 37408 | 31/12 00:00 → 10/01 02:00 |
-| epg-guide.com generica | http://www.epg-guide.com/it.gz | Thu, 31 Dec 2026 07:42:21 GMT | 7213694 | 1495 | 122030 | 11/12 01:10 → 04/01 00:00 |
+| epgshare01 IT1 | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | Fri, 01 Jan 2027 11:39:52 GMT | 1731110 | 196 | 20710 | 31/12 00:00 → 05/01 01:00 |
+| Open-EPG Italia | https://www.open-epg.com/files/italy.xml.gz | Fri, 01 Jan 2027 08:57:53 GMT | 988813 | 350 | 20558 | 31/12 00:00 → 04/01 04:15 |
+| IPTV-EPG.org Italia | https://iptv-epg.org/files/epg-it.xml.gz | Fri, 01 Jan 2027 07:04:41 GMT | 1856900 | 267 | 37355 | 01/01 00:00 → 11/01 02:00 |
+| epg-guide.com generica | http://www.epg-guide.com/it.gz | Fri, 01 Jan 2027 07:42:29 GMT | 7242819 | 1495 | 121696 | 11/12 01:10 → 05/01 00:00 |
 
 ## File unito
 
 - Canali con programmi nella finestra: **514**
-- Programmi (deduplicati canale+orario, descrizione più ricca): **35218**
-- Canali con programma in onda adesso: **497**
-- XML: 12396424 byte · gzip: 2813229 byte
-- Sky in onda adesso: 77 · DAZN: 100 · Rai: 38 · Mediaset/Canale5/Italia1/Rete4: 33 · K2: 1 · Frisbee: 1 · Boing Plus: 1
+- Programmi (deduplicati canale+orario, descrizione più ricca): **37801**
+- Canali con programma in onda adesso: **498**
+- XML: 13140374 byte · gzip: 3038601 byte
+- Sky in onda adesso: 77 · DAZN: 100 · Rai: 39 · Mediaset/Canale5/Italia1/Rete4: 33 · K2: 1 · Frisbee: 1 · Boing Plus: 1
 
 ## Copertura sulla lista (486 canali, programma in onda adesso)
 
 - epgshare01 IT1: **67/486**
 - Open-EPG Italia: **80/486**
 - IPTV-EPG.org Italia: **62/486**
-- epg-guide.com generica: **40/486**
+- epg-guide.com generica: **41/486**
 - **Unione: 81/486**
 
 ### Buchi residui per gruppo (senza programma in onda)
